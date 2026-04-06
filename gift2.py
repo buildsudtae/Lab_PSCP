@@ -1,0 +1,10 @@
+"""."""
+def main():
+    """."""
+    ans = 0
+    for _ in range(8):
+        num = int(input())
+        if not num%2:
+            ans += num
+    print(ans)
+main()
